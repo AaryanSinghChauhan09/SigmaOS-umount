@@ -9,7 +9,7 @@
 - **Registered in `SigmaOS-pkgs-deb` (`trixie-sigmaos`):** No
 - **`debian/` Packaging Metadata:** Missing
 - **Tests (`tests/` or inline):** Present
-- **CI Workflows (`.github/workflows/`):** Missing
+- **CI Workflows (`.github/workflows/`):** Present
 - **Wiki Staging (`wiki/Home.md`):** Present
 - **Rust Memory Safety:** Enforced (`#![forbid(unsafe_code)]`)
 - **Contract Provides:** `sigmaos-umount`
@@ -23,7 +23,6 @@
 - [ ] **Eliminate `unsafe` FFI/raw-pointer usage:** Refactor `unsafe` blocks in `src/` to safe `std`/`rustix`/`nix` abstractions and enforce `#![forbid(unsafe_code)]` at crate roots.
 - [ ] **Clean-room `piuparts` & `autopkgtest` (DEP-8):** Verify install -> upgrade -> purge lifecycle in a clean `debian:trixie` chroot (`piuparts`) and add `debian/tests/control` smoke tests.
 - [ ] **Reproducible build & multiarch parity:** Verify deterministic output with pinned `SOURCE_DATE_EPOCH` and cross-build parity for both `amd64` and `arm64`.
-- [ ] **CI workflow missing:** Add `.github/workflows/ci.yml` running build, lint, tests, and `.deb` validation.
 - [ ] **Changelog missing:** Add `CHANGELOG.md` / `debian/changelog` tracking user-visible changes.
 
 ## References
